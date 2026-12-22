@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Погода сейчас и прогноз на три дня для ваших городов.">
+    <meta name="theme-color" content="#eff4fa">
+    <title>Прогноз погоды</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell">
+        <a class="back-link" href="../"><span aria-hidden="true">←</span> Лабораторные</a>
+      </div>
+    </header>
+
+    <main class="shell main">
+      <header class="page-heading">
+        <h1>Прогноз погоды</h1>
+        <button class="refresh-button" id="refresh" type="button" disabled>
+          <span aria-hidden="true">↻</span> Обновить
+        </button>
+      </header>
+
+      <div class="dashboard no-location">
+        <section class="forecast" aria-label="Прогноз выбранной локации">
+          <div class="hero">
+            <h2 class="hero-location" id="location-name">Определяем местоположение</h2>
+            <p class="hero-detail" id="location-detail"></p>
+            <div class="hero-reading" id="current" hidden>
+              <p class="temperature" id="temperature"></p>
+              <div>
+                <p class="condition" id="condition"></p>
+                <p class="wind" id="wind"></p>
+              </div>
+            </div>
+            <p class="weather-status" id="weather-status" role="status">Ожидаем разрешение браузера…</p>
+          </div>
+
+          <section class="daily" id="daily" aria-labelledby="daily-title" hidden>
+            <h2 id="daily-title">Прогноз на 3 дня</h2>
+            <div class="days" id="days"></div>
+          </section>
+        </section>
+
+        <aside class="locations" aria-labelledby="locations-title">
+          <h2 id="locations-title">Локации</h2>
+          <ul class="location-list" id="location-list" hidden></ul>
+          <form class="city-form" id="city-form" novalidate hidden>
+            <label for="city-query" id="city-label">Город</label>
+            <input id="city-query" type="text" placeholder="Например, Казань"
+                   autocomplete="off" maxlength="100" required role="combobox"
+                   aria-autocomplete="list" aria-expanded="false" aria-controls="city-options"
+                   aria-describedby="city-error">
+            <p class="field-error" id="city-error" role="alert" hidden></p>
+            <p class="field-status" id="city-status" role="status"></p>
+            <ul class="city-options" id="city-options" role="listbox" aria-label="Подходящие города" hidden></ul>
+            <button class="add-city" id="add-city" type="submit">Показать прогноз</button>
+          </form>
+        </aside>
+      </div>
+      <footer class="data-source">
+        <a href="https://open-meteo.com/">Погода Open-Meteo</a>
+        <a href="https://www.geonames.org/">Геоданные GeoNames</a>
+      </footer>
+    </main>
+  </body>
+</html>
