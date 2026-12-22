@@ -4,9 +4,9 @@
 
 | Работа | Приложение | Материалы |
 | --- | --- | --- |
-| Лабораторная 1 | [Книжный магазин](https://pzof1.github.io/web/lab1-books-shop/) | [README](lab1-books-shop/README.md) |
-| Лабораторная 2 | [ToDo](https://pzof1.github.io/web/lab2-todo/) | [README](lab2-todo/README.md) |
-| Лабораторная 3 | [2048](https://pzof1.github.io/web/lab3-2048/) | [README](lab3-2048/README.md) |
+| Лабораторная 1 | [Книжный магазин](https://pzof1.github.io/web/lab1-books-shop/) | [Отчёт](lab1-books-shop/README.md) |
+| Лабораторная 2 | [ToDo](https://pzof1.github.io/web/lab2-todo/) | [Отчёт](lab2-todo/README.md) |
+| Лабораторная 3 | [2048](https://pzof1.github.io/web/lab3-2048/) | [Отчёт](lab3-2048/README.md) |
 
 ## Требования репозитория
 
